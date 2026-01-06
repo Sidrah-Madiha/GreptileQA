@@ -21,6 +21,7 @@ BATCH_SIZE = 1
 
 LEARNING_RATE = 0.0001
 DROPOUT = 0.75
+QA = 'toBeRemovedLater'
 
 # Specify these directory paths
 

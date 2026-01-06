@@ -6,7 +6,8 @@ the [NASA Sample and Return Challenge](https://www.nasa.gov/directorates/spacete
 - Fulfillment of this project gives first hand experience on the three essential elements of robotics, which are perception, decision making and actuation. The project is carried out in a simulator environment built with the Unity game engine.
 - For more information about this project, check
 [the starter code as provided by Udacity](https://github.com/udacity/RoboND-Rover-Project)
-
+Check for PR
+Case 1 with only Summary
 
 # [WRITEUP](./WRITEUP.md)
 
